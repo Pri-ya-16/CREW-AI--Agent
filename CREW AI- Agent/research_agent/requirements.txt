@@ -1,0 +1,7 @@
+crewai
+crewai-tools
+openai
+anthropic
+python-dotenv
+langchain-openai
+langchain-anthropic
